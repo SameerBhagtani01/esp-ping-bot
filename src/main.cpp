@@ -6,12 +6,14 @@
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 
-#define BUZZER_PIN D8
-LiquidCrystal_I2C lcd(0x27, 16, 2);
-
 void printToLCD(String msg);
 void successBeep();
 void failureBeep();
+
+#define BUZZER_PIN D8
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+
+String serverURL = "https://example.com"; // your server URL here
 
 void setup()
 {
@@ -38,7 +40,7 @@ void loop()
         WiFiClientSecure client;
         client.setInsecure();
         HTTPClient http;
-        http.begin(client, "https://dole-shole-cvlx.onrender.com/api/ping");
+        http.begin(client, serverURL);
 
         successBeep();
         printToLCD("Sending Request...");
