@@ -28,10 +28,11 @@ A simple and reliable ESP8266-based ping bot that keeps tabs on your server! It 
 
 ## 🎯 How to Use
 
-1. Flash the code onto your ESP8266.
-2. On first boot or if Wi-Fi drops, connect to the AP named `ESP Setup` and configure your Wi-Fi credentials.
-3. Once connected, the bot pings your server every 10 mins, showing status on the LCD and beeping for success/failure.
-4. Lost connection? The device falls back to AP setup mode to get you back online quickly! 🔄
+1. Change the variable `serverURL` in `main.cpp` to the server's URL you want to ping.
+2. Flash the code onto your ESP8266.
+3. On first boot or if Wi-Fi drops, connect to the AP named `ESP Setup` and configure your Wi-Fi credentials.
+4. Once connected, the bot pings your server every 10 mins, showing status on the LCD and beeping for success/failure.
+5. Lost connection? The device falls back to AP setup mode to get you back online quickly! 🔄
 
 ## ⚠️ Things to Note
 
